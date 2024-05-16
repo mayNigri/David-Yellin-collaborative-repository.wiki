@@ -19,7 +19,7 @@
 
 **Alternative Flows:**
 - **A5a. If the comment contains inappropriate content:** The system displays an error message, and the comment is not posted.
-- **-A3a. If the text area is left empty and submit is pressed:** The system prompts the user to enter text before submitting.
+- **A3a. If the text area is left empty and submit is pressed:** The system prompts the user to enter text before submitting.
 
 
 **Exception Flows:**
