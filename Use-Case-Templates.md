@@ -286,7 +286,7 @@
 - **Unauthorized Access:** If a user attempts to download a lesson plan without being logged in, they will be prompted to log in or register.
 - **Access Restrictions:** If the lesson plan is restricted or requires special permissions to access, the system will notify the user accordingly.
 
-## Postconditions
+**Postconditions:**
 - The user successfully downloads the lesson plan file to their local device.
 - The lessons are saved on the device from which the teacher connected.
 
