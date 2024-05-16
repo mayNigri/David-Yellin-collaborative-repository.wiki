@@ -1,5 +1,3 @@
-# Use Case Templates
-
 ## 1. Comment on a Lesson
 
 **Use Case Name:** Comment on a Lesson  
