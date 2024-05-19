@@ -235,7 +235,7 @@
 
 **Use Case Name:** Rate Lesson  
 **Description:** This use case allows teachers to provide feedback on the quality and effectiveness of the lesson plans.  
-**Actors:** Teacher, Administrator
+**Actors:** Teacher, Administrator, DB
 
 **Preconditions:**
 - Users must be registered and logged into the website.
@@ -264,7 +264,7 @@
 
 **Use Case Name:** Download Lesson  
 **Description:** This use case enables registered users to download lesson plans from the website for offline use or reference.  
-**Actors:** Teacher, Administrator
+**Actors:** Teacher, Administrator, DB
 
 **Preconditions:**
 - Users must be registered and logged into the website.
@@ -294,7 +294,7 @@
 
 **Use Case Name:** Add to Favorites  
 **Description:** This use case enables registered users to bookmark and save specific lesson plans for quick access and reference.  
-**Actors:** Teacher, Administrator
+**Actors:** Teacher, Administrator, DB
 
 **Preconditions:**
 - Users must be registered and logged into the website.
