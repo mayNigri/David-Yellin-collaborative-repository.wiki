@@ -15,5 +15,7 @@
 - **Technologies**: Firebase SDK
 - **Description**: Provides direct integration from the client layer to Firebase services, using the Firebase SDK for efficient interaction with Firebase features.
 
-![Web Application Architecture v2](https://github.com/mayNigri/David-Yellin-collaborative-repository/assets/35052574/82254c90-d8d3-4260-842e-a7b59ac1851d)
+
+![architecture](https://github.com/mayNigri/David-Yellin-collaborative-repository/assets/169159433/621384de-580a-48e5-bfbe-d5b448759a7c)
+
 
