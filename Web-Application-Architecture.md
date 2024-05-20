@@ -14,11 +14,3 @@
 #### 3. API Integration
 - **Technologies**: Firebase SDK
 - **Description**: Provides direct integration from the client layer to Firebase services, using the Firebase SDK for efficient interaction with Firebase features.
-
-#### 4. Search and Filtering
-- **Technologies**: Firebase Firestore Queries
-- **Description**: Utilizes Firestore’s powerful query capabilities for filtering and retrieving data based on various parameters set by the user.
-
-#### 5. Deployment and Monitoring
-- **Technologies**: Firebase Hosting and Google Analytics
-- **Description**: Firebase Hosting offers fast and secure hosting for the web app with CDN support, SSL by default, and easy deployment processes. Google Analytics is integrated through Firebase for monitoring user interactions and app performance.
