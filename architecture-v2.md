@@ -1,32 +1,75 @@
-Presentation Layer:
+# Web Application Architecture Overview
 
-User Interface (UI): This layer will consist of the front-end code (e.g., HTML, CSS, JavaScript) that will render the user interface for the website. It will handle user interactions, form submissions, and display data fetched from the backend.
+## Presentation Layer
 
+### User Interface (UI)
+- **Technologies**: HTML, CSS, JavaScript
+- **Responsibilities**:
+  - Render the user interface for the website.
+  - Handle user interactions and form submissions.
+  - Display data fetched from the backend.
 
-Application Layer:
+## Application Layer
 
-Web Application: This layer will be the core of your application, implemented using a server-side language (e.g., Java with Spring, Python with Flask, Node.js with Express, etc.). It will handle incoming HTTP requests, process data, and interact with the database and other services.
-Authentication and Authorization: This component will handle user registration, login, and authorization for different actions based on the user's role (teacher or admin).
-Lesson Plan Management: This component will handle CRUD operations (Create, Read, Update, Delete) for lesson plans, including uploading, retrieving, updating, and deleting lesson plans.
-Rating and Commenting: This component will manage the functionality for rating and commenting on lesson plans.
-Favorites Management: This component will handle adding and removing lesson plans from a user's favorites list.
-Search and Filtering: This component will provide search and filtering capabilities for lesson plans based on various criteria (e.g., subject, grade level, etc.).
+### Web Application
+- **Technologies**: Java with Spring, Python with Flask, Node.js with Express
+- **Responsibilities**:
+  - Handle incoming HTTP requests.
+  - Process data and interact with the database and other services.
 
+### Authentication and Authorization
+- **Responsibilities**:
+  - Manage user registration, login, and authorization based on user roles (teacher or admin).
 
-Data Layer:
+### Lesson Plan Management
+- **Responsibilities**:
+  - Perform CRUD operations for lesson plans.
+  - Manage uploading, retrieving, updating, and deleting lesson plans.
 
-Database: You will need a database (e.g., MySQL, PostgreSQL, MongoDB) to store user data, lesson plan data, ratings, comments, and other related information.
-Object-Relational Mapping (ORM) or Data Access Layer: This layer will facilitate communication between the application layer and the database, abstracting away the low-level database operations.
+### Rating and Commenting
+- **Responsibilities**:
+  - Manage rating and commenting on lesson plans.
 
+### Favorites Management
+- **Responsibilities**:
+  - Handle adding and removing lesson plans from a user's favorites list.
 
-Services Layer:
+### Search and Filtering
+- **Responsibilities**:
+  - Provide search and filtering capabilities based on criteria like subject and grade level.
 
-Notification Service: This service will handle sending notifications to users for various events, such as new comments on their lesson plans or updates to their favorites.
-File Storage Service: This service will handle the storage and retrieval of uploaded lesson plan files (e.g., using a cloud storage service like Amazon S3 or a local file system).
+## Data Layer
 
+### Database
+- **Technologies**: MySQL, PostgreSQL, MongoDB
+- **Responsibilities**:
+  - Store user data, lesson plan data, ratings, comments, and other related information.
 
-Cross-cutting Concerns:
+### Object-Relational Mapping (ORM) / Data Access Layer
+- **Responsibilities**:
+  - Facilitate communication between the application layer and the database.
+  - Abstract away low-level database operations.
 
-Logging: Implement a logging mechanism to log application events, errors, and other relevant information for debugging and monitoring purposes.
-Caching: Implement caching mechanisms to improve performance by caching frequently accessed data, such as lesson plan details or user preferences.
-Security: Implement security measures like encryption, input validation, and protection against common web vulnerabilities (e.g., SQL injection, XSS, CSRF).
+## Services Layer
+
+### Notification Service
+- **Responsibilities**:
+  - Send notifications to users for events like new comments or updates to their favorites.
+
+### File Storage Service
+- **Responsibilities**:
+  - Handle storage and retrieval of uploaded lesson plan files (e.g., Amazon S3, local file system).
+
+## Cross-cutting Concerns
+
+### Logging
+- **Responsibilities**:
+  - Log application events, errors, and other relevant information for debugging and monitoring.
+
+### Caching
+- **Responsibilities**:
+  - Improve performance by caching frequently accessed data like lesson plan details or user preferences.
+
+### Security
+- **Responsibilities**:
+  - Implement security measures including encryption, input validation, and protection against web vulnerabilities (SQL injection, XSS, CSRF).
