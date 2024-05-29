@@ -21,4 +21,5 @@ in the initial phase, the system will support 200 teaching students.
 * ### Easy-to-operate interface -
  a convenient system that allows an efficient and simple search for the desired classes, with the help of a few clicks.
 
-* ### Short response time - the system response will not exceed 3 seconds for each command from the user.
+* ### Short response time -
+ the system response will not exceed 3 seconds for each command from the user.
