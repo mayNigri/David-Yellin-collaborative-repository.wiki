@@ -7,7 +7,8 @@ this tool will allow you to filter the existing content on the site according to
 * ### Displaying content to registered users only -
  in order to see all the content on the site, the student must be a registered user.
 
-* ### Search for lesson plans - there will be a search bar on the website, search by keywords.
+* ### Search for lesson plans - 
+there will be a search bar on the website, search by keywords.
 
 * ### Rating of lesson plans -
  users will have the option to rate the existing lesson plans on the site, where the rating will be on a scale ranging from 1 to 5, where 5 is the highest score and 1 is the lowest score.
