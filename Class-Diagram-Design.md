@@ -13,7 +13,6 @@
 - **Methods**:
   - login(email, password): Boolean
   - logout(): void
-  - updateProfile(details): void
   - addFavorite(lessonID: String): void
   - removeFavorite(lessonID: String): void
 
@@ -24,7 +23,7 @@
   - description: String
   - category: String
   - contentURL: String (URLs to videos or external resources)
-  - uploaderID: String (Reference to User)
+  - uploaderUserID: User (Reference to User)
   - averageRating: Float (average of user ratings)
   - ratingsCount: Integer (number of ratings received)
 - **Methods**:
@@ -37,8 +36,8 @@
 ### 3. Comment
 - **Attributes**:
   - commentID: String
-  - lessonID: String (Reference to Lesson)
-  - authorID: String (Reference to User)
+  - lessonID: Lesson (Reference to Lesson)
+  - authorID: User (Reference to User)
   - text: String
   - timestamp: DateTime
 - **Methods**:
