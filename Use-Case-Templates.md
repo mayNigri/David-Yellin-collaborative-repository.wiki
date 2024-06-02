@@ -235,7 +235,7 @@
 
 **Use Case Name:** Rate Lesson  
 **Description:** This use case allows teachers to provide feedback on the quality and effectiveness of the lesson plans.  
-**Actors:** Teacher, Administrator, DB
+**Actors:** Teacher, DB
 
 **Preconditions:**
 - Users must be registered and logged into the website.
@@ -246,7 +246,7 @@
 2. User selects the "Rate Lesson" option.
 3. User provides a rating on a scale (1 to 5 stars).
 4. User submits the rating and comments.
-5. The administrator records the rating and associated feedback.
+5. The database records the rating.
 
 **Alternative Flows:**
 - If the teacher encounters technical difficulties while accessing the rating interface, they will contact the administrator for assistance.
