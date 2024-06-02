@@ -126,10 +126,10 @@
 
 **Use Case Name:** Manage Lessons  
 **Actor:** Administrator, Teacher, DB  
-**Description:** Allows the administrator to manage lessons, including creating, updating, and deleting lessons.
+**Description:** Allows the users to manage lessons including: creating, updating, and deleting lessons.
 
 **Preconditions:**
-- The administrator must be logged in with administrative privileges.
+- The user must be logged.
 
 **Main Flow:**
 **1. Creating a New Lesson:**
@@ -166,7 +166,7 @@
 - **E1a, E2a, E3a. If the database operation fails (create, update, delete):** The system displays an error message stating that the operation could not be completed and suggests trying again later.
 
 **Postconditions:**
-- Lessons are created, updated, or deleted based on the administrator's actions.
+- Lessons are created, updated, or deleted based on user's actions.
 
 # 6. Sign-Up
 
