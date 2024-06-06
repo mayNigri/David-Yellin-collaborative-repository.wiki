@@ -1,0 +1,15 @@
+# Test Cases
+
+| Test ID | Test Description    | Pre condition                                           | Test Steps                                                                 | Test Data (inputs)   | Expected Results                             |
+|---------|---------------------|--------------------------------------------------------|----------------------------------------------------------------------------|----------------------|----------------------------------------------|
+| 1       | add to favorites    | 1. connection to the FireBase<br>2. lesson is not in the favorites of the user | 1. Enter lesson<br>2. press on favorite button<br>3. move to favorites page<br>4. check that the lesson is there | lesson               | lesson to be added to favorites              |
+| 2       | delete favorites    | 1. connection to the FireBase<br>2. lesson is in the favorites of the user     | 1. Enter favorites page<br>2. choose lesson<br>3. press in the favorite button<br>4. check that the lesson is removed from the favorites | lesson               | lesson to be removed from favorites          |
+| 3       | add lesson          | connection to the FireBase                            | try to add lesson to current user                                          | no data              | new lesson on the data base                  |
+| 4       | delete lesson       | connection to the FireBase                            | try to delete current user lesson                                          | lesson               | lesson removed for the firebase              |
+| 5       | modify lesson       | connection to the FireBase                            | try to modify current user lesson                                          | lesson               | updated fields in the firebase                |
+| 6       | delete others lessons | connection to the FireBase                           | try to delete a lesson of another user                                     | lesson               | fail                                         |
+| 7       | modify others lessons | connection to the FireBase                           | try to modify a lesson of another user                                     | lesson               | fail                                         |
+| 8       | filter              | each lesson for each filter                           | 1. add data (lessons) to firebase<br>2. filter the lessons by fields       | fields that are provided by Ran | show all lessons with the chosen fields    |
+| 9       | search              | data                                                  | 1. add data (lessons) to firebase<br>2. search for lessons with some keywords | random keywords      | expected to find lessons related to the keywords |
+| 10      | responsive UI       | UI                                                    | 1. open on PC in chrome/edge/firefox<br>2. open on mobile android/apple    | different types of browsers | to work well on any platform              |
+
