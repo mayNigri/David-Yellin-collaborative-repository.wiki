@@ -1,5 +1,3 @@
-# Test Cases
-
 | Test ID | Test Description    | Pre condition                                           | Test Steps                                                                 | Test Data (inputs)   | Expected Results                             |
 |---------|---------------------|--------------------------------------------------------|----------------------------------------------------------------------------|----------------------|----------------------------------------------|
 | 1       | add to favorites    | 1. connection to the FireBase<br>2. lesson is not in the favorites of the user | 1. Enter lesson<br>2. press on favorite button<br>3. move to favorites page<br>4. check that the lesson is there | lesson               | lesson to be added to favorites              |
